@@ -1,30 +1,30 @@
 {
-  "versionCode": 36,
-  "versionName": "3.6",
-  "downloadUrl": "TianqingCarLauncher_v3.6.apk.b64",
-  "sha256": "8779599810192e982280c54c76f9019e886cf03eea3c12fb47e51c9b478afe5d",
-  "apkSize": 340738,
+  "versionCode": 38,
+  "versionName": "3.8",
+  "downloadUrl": "TianqingCarLauncher_v3.8.apk.b64",
+  "sha256": "cba30fe5da196888a3b793fbd386e71303eb4ebcc3db6340e3606805cdb6f640",
+  "apkSize": 344834,
   "parts": [
     {
-      "url": "TianqingCarLauncher_v3.6.part1.b64",
-      "sha256": "e454c364a238669e7f40b8935aab1ec997c14d1755c86dff9f0af701bb8b58f3",
-      "size": 85185
+      "url": "TianqingCarLauncher_v3.8.part1.b64",
+      "sha256": "4a93587007985beb5db8a43a7b1607cc53834fd0204faee6a9c28bf8cd100215",
+      "size": 86209
     },
     {
-      "url": "TianqingCarLauncher_v3.6.part2.b64",
-      "sha256": "32a8f09f2e34bcf46a5dc9a1b1778c69e091ec813c801c2d9751cb4a12cee82e",
-      "size": 85185
+      "url": "TianqingCarLauncher_v3.8.part2.b64",
+      "sha256": "e972e2322239be706474b1c9156f6836ec508c86f0857503a91dce5d9d7b9d68",
+      "size": 86209
     },
     {
-      "url": "TianqingCarLauncher_v3.6.part3.b64",
-      "sha256": "700d4ff209a01f1a8d5d1cce158b6c7df14cf1dfa064e518151938a0940f2647",
-      "size": 85185
+      "url": "TianqingCarLauncher_v3.8.part3.b64",
+      "sha256": "571607c679f968552afc903ce1ca8ebdd3d622a5da2cacd55a7b361831274eb5",
+      "size": 86209
     },
     {
-      "url": "TianqingCarLauncher_v3.6.part4.b64",
-      "sha256": "4bf67ea4e139422f14082f3127dd8e8026247460617cf1a664381820796ab94d",
-      "size": 85183
+      "url": "TianqingCarLauncher_v3.8.part4.b64",
+      "sha256": "01f965718c29fe3c2650dd68420d1d0b9e85444729f276bdab830a5a089ae81d",
+      "size": 86207
     }
   ],
-  "notes": "v3.6：修舊版下載SHA不對（檔案瘦身背景壓小、舊版串流解碼較不易截斷；新版分段驗證下載、每段驗SHA失敗只重下該段）；手機電量真實百分比（讀不到NA）；CAN自動偵測（讀不到NA不一直問）；導航王自動更新檢查；藍牙音樂開原廠來源；安裝首次啟用需密碼（私下交付不公開）；神盾與Google一起開。停好車再安裝測試。"
+  "notes": "v3.8：WiFi 沒開顯示「WiFi 關」熄燈、開了未連上顯示「WiFi 未連」熄燈、連上才亮，點 WiFi 開系統 WiFi 頁開關連接；點藍牙直接開系統已配對設備頁可開關連接，藍牙關閉同步熄燈顯示「藍牙 關」；音樂上一首/播放/下一首控制不了原廠已移除假按鈕，改點開原廠藍牙音樂頁在原廠頁控制（長按可選原廠頁記住）；手機電量實機測不出來，依使用者指示整格刪除，不顯示百分比/NA；保留導航路段選擇大字清楚（藍色建議/灰色其他、時間距離大字）、分段驗證更新、CAN自動偵測NA、導航王自動更新、神盾與Google一起開、安裝首次啟用需密碼（私下交付不公開）。停好車再安裝測試。"
 }
