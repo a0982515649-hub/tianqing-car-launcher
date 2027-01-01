@@ -1,30 +1,30 @@
 {
-  "versionCode": 43,
-  "versionName": "4.3",
-  "downloadUrl": "TianqingCarLauncher_v4.3.apk.b64",
-  "sha256": "65618059fc5d8c205b0289ea42570f46cc9f1528b85cff600c49c9b830edf18f",
-  "apkSize": 357122,
+  "versionCode": 44,
+  "versionName": "4.4",
+  "downloadUrl": "TianqingCarLauncher_v4.4.apk.b64",
+  "sha256": "b24ebb5bd1fa3e4299beb11e2e3df85c3585934df88b6adc9d25359d3b67cffe",
+  "apkSize": 418640,
   "parts": [
     {
-      "url": "TianqingCarLauncher_v4.3.part1.b64",
-      "sha256": "aeea6a7d47c3ec2a97d7c5be82e417282199e2f0b16e86a0c3a94aad1a72ea01",
-      "size": 89281
+      "url": "TianqingCarLauncher_v4.4.part1.b64",
+      "sha256": "3b7be4cadcb317ed682d5642c90aa1d7d0e9709d9cf4afb9a71b9acf82690079",
+      "size": 104660
     },
     {
-      "url": "TianqingCarLauncher_v4.3.part2.b64",
-      "sha256": "c5505789de55a173e31f6be18c308e39091150f94754fc9f26f77dbe510dceac",
-      "size": 89281
+      "url": "TianqingCarLauncher_v4.4.part2.b64",
+      "sha256": "b2020211b37c6f3161b2eb6b256e5c8248580ee45a62a135583cc0996f7b0a6a",
+      "size": 104660
     },
     {
-      "url": "TianqingCarLauncher_v4.3.part3.b64",
-      "sha256": "f2d6221ddacd55ff7a71ccf63370db7f4211d70acff72ca8ad288c0f4ec02a5b",
-      "size": 89281
+      "url": "TianqingCarLauncher_v4.4.part3.b64",
+      "sha256": "3218aa0087daebe46307ea9566ef82c9dcf55b3e9139e4c8791059795408360e",
+      "size": 104660
     },
     {
-      "url": "TianqingCarLauncher_v4.3.part4.b64",
-      "sha256": "cf54944b4ffbbe9ff9cef6c3db4f8008f0f0a8ef56765ea69bd6d828dab0228e",
-      "size": 89279
+      "url": "TianqingCarLauncher_v4.4.part4.b64",
+      "sha256": "986420942fad3241747d831cc2b800790a58c1ef26575f196ab507204b753bdb",
+      "size": 104660
     }
   ],
-  "notes": "v4.3：藍牙配對狀態顯示。主畫面藍牙格分清關（熄燈）、未連（熄燈，已配對名稱只作輔助說明不寫成已連）、搜尋中/配對中/連線中、配對成功、已連加裝置名稱（亮燈，讀不到名稱不編）、配對失敗/連線失敗/已中斷跳提示給下一步（開原廠配對頁/重配教學，行車中延後停車才跳）。監聽配對、ACL、adapter 與 profile 連線事件，回主畫面與每秒重讀；原廠 stack 不給標準 API 時以 profile 已連清單推斷，不假裝配對成功。點藍牙仍開原廠/系統配對頁，不自做配對、不自動配對、不存配對碼。保留 v4.2 晝夜亮度修復、YouTube 網路條件（沒網路不能按），v4.1 藍牙三態、CarPlay 大按鈕、導航先選路段、藍牙音樂原廠頁、WiFi燈、手機電量刪除、分段驗證更新、CAN NA、導航王提醒、安裝首次啟用需密碼（私下交付不公開）。停好車再安裝測試。"
+  "notes": "v4.4：測速資料內建＋平台更新＋匯入修復。官方測速 CSV（警政署資料集7320，2026-12-31，1942筆）內建進程式，首次開啟自動載入免選檔案；更多功能→匯入測速資料→更新測速資料，連固定載點平台抓 speed_cameras.csv，驗 SHA/筆數通過才取代、失敗保留舊版，平台抓不到備援官方 data.gov.tw，沒網路用內建版顯示資料日期。手動匯入保留備用：系統檔案選擇器打不開自動改內建瀏覽掃 Download/USB/SD，按下去一定有畫面不靜默；解析支援警政署官方格式與舊格式、UTF-8/BOM/Big5，成功顯示筆數來源、失敗顯示第幾列問題不假裝，最後一次成功那份為準、可切回內建官方版。公開包多放測速公開資料2檔 speed_cameras.csv 與 speed_version.json（政府公開資料、無個資）。保留 v4.3 藍牙配對狀態、v4.2 晝夜亮度與 YouTube 網路條件、v4.1 藍牙三態、CarPlay 大按鈕、導航先選路段、藍牙音樂原廠頁、WiFi燈、手機電量刪除、分段驗證更新、CAN NA、導航王提醒、安裝首次啟用需密碼（私下交付不公開）。停好車再安裝測試。"
 }
