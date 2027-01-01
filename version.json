@@ -1,30 +1,30 @@
 {
-  "versionCode": 46,
-  "versionName": "4.6",
-  "downloadUrl": "TianqingCarLauncher_v4.6.apk.b64",
-  "sha256": "58da0c9ba88e22b7093eceb6307ffaac90b8465128c2018bb508e5e322355236",
-  "apkSize": 426832,
+  "versionCode": 47,
+  "versionName": "4.7",
+  "downloadUrl": "TianqingCarLauncher_v4.7.apk.b64",
+  "sha256": "fd42b92b56353ce9ee6018a27d90548628304b887bc3d5cf0c4a0482a21d41ae",
+  "apkSize": 439120,
   "parts": [
     {
-      "url": "TianqingCarLauncher_v4.6.part1.b64",
-      "sha256": "dd916d50df31bc9fe6c8a0546e3c3576eb200c82f5cde07cf14551be19466a7c",
-      "size": 106708
+      "url": "TianqingCarLauncher_v4.7.part1.b64",
+      "sha256": "2a78924fc8678d878416ce92c24c7aae2b20cac188db316a14e87d7fc479cad2",
+      "size": 109780
     },
     {
-      "url": "TianqingCarLauncher_v4.6.part2.b64",
-      "sha256": "7845e454f03d33cb84adc052c139c14f2c14d1eefa4efff3d35c4c69778d8af0",
-      "size": 106708
+      "url": "TianqingCarLauncher_v4.7.part2.b64",
+      "sha256": "76255502fad843a7549a0b4937af0a38eef75966bacaff942e19cc87bfe66889",
+      "size": 109780
     },
     {
-      "url": "TianqingCarLauncher_v4.6.part3.b64",
-      "sha256": "6806b407caed24e821c2840e234bc2e40f263c1ac56e90bc4b219f1ee6d1cb60",
-      "size": 106708
+      "url": "TianqingCarLauncher_v4.7.part3.b64",
+      "sha256": "446d43b61701abe350553c004c910d618ded2cc10f06e911c21c1ee59156834a",
+      "size": 109780
     },
     {
-      "url": "TianqingCarLauncher_v4.6.part4.b64",
-      "sha256": "0a6aff266266e11a1f5046c0ca55682e1b7744f6c14d5223ba4c0d952ebeabaf",
-      "size": 106708
+      "url": "TianqingCarLauncher_v4.7.part4.b64",
+      "sha256": "de1822831dbd0d224edf25ff8657f68005a96fb006dfac636a0a04dbf677a358",
+      "size": 109780
     }
   ],
-  "notes": "v4.6：藍牙已連結沒亮燈修復＋WiFi快捷自動連＋雙邊開自動直連。藍牙多路偵測任一路證實連上亮燈寫藍牙連接成功，已配對不算連上，更多功能加藍牙診斷頁（MAC遮罩）；之前連過的裝置雙邊藍牙都開自動直連，不用點進去點裝置。WiFi短按開關＋自動連已配對網路（上次手機熱點優先），長按進設定頁；開啟/搜尋/連接中不寫已連，連上SSID拿到IP才亮WiFi已連，30秒找不到停下提示，熱點後開背景自動接。保留原廠藍牙介面、測速資料內建（警政署7320，2026-12-31，1942筆）＋平台更新、晝夜亮度、YouTube網路條件、CarPlay、分段驗證更新、CAN NA、安裝首次啟用需密碼（私下不公開）。停好車再安裝測試。"
+  "notes": "v4.7：藍牙＋WiFi 一版修。實機診斷標準路全滅確認原廠藍牙模組分離，藍牙改原廠唯讀訊號（FYT IPC 訂閱/QF 屬性/TWUtil/Settings 鍵/音訊裝置）任一證實連上亮燈寫藍牙連接成功；找到以前連過的藍牙裝置與 WiFi 網路雙邊開自動觸發連線，失敗寫清原因下一步；WiFi 判定放寬 SSID 讀不到不擋、IP＋系統證實才寫已連；診斷頁藍牙＋WiFi 同頁一起判斷、與主畫面同一套邏輯。保留原廠藍牙介面、測速資料內建（警政署7320，2026-12-31，1942筆）＋平台更新、晝夜亮度、YouTube網路條件、CarPlay、分段驗證更新、CAN NA、安裝首次啟用需密碼（私下不公開）。停好車再安裝測試。"
 }
