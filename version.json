@@ -1,30 +1,30 @@
 {
-  "versionCode": 45,
-  "versionName": "4.5",
-  "downloadUrl": "TianqingCarLauncher_v4.5.apk.b64",
-  "sha256": "a4d8a7801c0499a0c3eb8ae9bbcb10645ad200d828ef414c98bd9ee200995426",
-  "apkSize": 418640,
+  "versionCode": 46,
+  "versionName": "4.6",
+  "downloadUrl": "TianqingCarLauncher_v4.6.apk.b64",
+  "sha256": "58da0c9ba88e22b7093eceb6307ffaac90b8465128c2018bb508e5e322355236",
+  "apkSize": 426832,
   "parts": [
     {
-      "url": "TianqingCarLauncher_v4.5.part1.b64",
-      "sha256": "ee0da24c10c666087275b76d5869f197dc32bcf0feca1a48b1c86b2dbe458432",
-      "size": 104660
+      "url": "TianqingCarLauncher_v4.6.part1.b64",
+      "sha256": "dd916d50df31bc9fe6c8a0546e3c3576eb200c82f5cde07cf14551be19466a7c",
+      "size": 106708
     },
     {
-      "url": "TianqingCarLauncher_v4.5.part2.b64",
-      "sha256": "3bf7445248a6893f199d3d6e3eea42f7a8e83806161423812d0d285b6e4c26a7",
-      "size": 104660
+      "url": "TianqingCarLauncher_v4.6.part2.b64",
+      "sha256": "7845e454f03d33cb84adc052c139c14f2c14d1eefa4efff3d35c4c69778d8af0",
+      "size": 106708
     },
     {
-      "url": "TianqingCarLauncher_v4.5.part3.b64",
-      "sha256": "62abf2de8185de5fd8a62655ce3198264521a42b165569cb71897740e16c4476",
-      "size": 104660
+      "url": "TianqingCarLauncher_v4.6.part3.b64",
+      "sha256": "6806b407caed24e821c2840e234bc2e40f263c1ac56e90bc4b219f1ee6d1cb60",
+      "size": 106708
     },
     {
-      "url": "TianqingCarLauncher_v4.5.part4.b64",
-      "sha256": "e75258397f95da4248ac044b6e9dc4849b18e3e4ad1f3811aa9b841460db341e",
-      "size": 104660
+      "url": "TianqingCarLauncher_v4.6.part4.b64",
+      "sha256": "0a6aff266266e11a1f5046c0ca55682e1b7744f6c14d5223ba4c0d952ebeabaf",
+      "size": 106708
     }
   ],
-  "notes": "v4.5：藍牙改用原廠藍牙介面＋連接成功才亮燈。點狀態列藍牙或底排藍牙電話，開原廠藍牙介面（搜尋設備/連接設備/斷開連接/清除設備、已配對與可配對設備清單），系統藍牙頁保留長按備用。燈號嚴格分開已配對與連接成功：真的連上（電話或媒體實際連上）才亮燈並寫「藍牙連接成功」加裝置名稱；已配對但沒連上不亮燈寫「已配對，未連接」；沒配對寫「藍牙未連接」不亮燈；已配對清單有裝置不算連接成功。回主畫面即時重讀，手機藍牙關掉熄燈。保留 v4.4 測速資料內建（警政署資料集7320，2026-12-31，1942筆）＋平台自動抓測速＋匯入備援、v4.2 晝夜亮度與 YouTube 網路條件、CarPlay、導航先選路段、藍牙音樂原廠頁、分段驗證更新、CAN NA、導航王提醒、安裝首次啟用需密碼（私下交付不公開）。停好車再安裝測試。"
+  "notes": "v4.6：藍牙已連結沒亮燈修復＋WiFi快捷自動連＋雙邊開自動直連。藍牙多路偵測任一路證實連上亮燈寫藍牙連接成功，已配對不算連上，更多功能加藍牙診斷頁（MAC遮罩）；之前連過的裝置雙邊藍牙都開自動直連，不用點進去點裝置。WiFi短按開關＋自動連已配對網路（上次手機熱點優先），長按進設定頁；開啟/搜尋/連接中不寫已連，連上SSID拿到IP才亮WiFi已連，30秒找不到停下提示，熱點後開背景自動接。保留原廠藍牙介面、測速資料內建（警政署7320，2026-12-31，1942筆）＋平台更新、晝夜亮度、YouTube網路條件、CarPlay、分段驗證更新、CAN NA、安裝首次啟用需密碼（私下不公開）。停好車再安裝測試。"
 }
