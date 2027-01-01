@@ -1,0 +1,7 @@
+{
+  "versionCode": 33,
+  "versionName": "3.3",
+  "downloadUrl": "TianqingCarLauncher_v3.3.apk.b64",
+  "sha256": "b6c20e961a83df6db646e6cbf08aec308d41aa985326f1085db32de4e579defe",
+  "notes": "v3.3：GitHub 公開固定載點已啟用，連網路自己檢查更新、同意才下載安裝、不用 key 網址；藍牙音樂點開原廠 BT Music 來源；安裝首次啟用需密碼（密碼私下交付，不公開）；狀態列放大；神盾與 Google 一起開；CAN 大字感應。停好車再安裝測試。"
+}
