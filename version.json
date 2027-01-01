@@ -1,30 +1,30 @@
 {
-  "versionCode": 41,
-  "versionName": "4.1",
-  "downloadUrl": "TianqingCarLauncher_v4.1.apk.b64",
-  "sha256": "1651343426206f59d1b223adc8c45dcd6d9f19178d9269421eab5225b36a8f09",
-  "apkSize": 348930,
+  "versionCode": 42,
+  "versionName": "4.2",
+  "downloadUrl": "TianqingCarLauncher_v4.2.apk.b64",
+  "sha256": "438333f5162cbd179ca7e5dd4d5c413951b9b282547bd5f67498e029c5643ba3",
+  "apkSize": 353026,
   "parts": [
     {
-      "url": "TianqingCarLauncher_v4.1.part1.b64",
-      "sha256": "b817e68ed8222e5fd28423a0e677c1068119ab4fe1c39e32c3004aa3bac239bf",
-      "size": 87233
+      "url": "TianqingCarLauncher_v4.2.part1.b64",
+      "sha256": "5df26d4abcef8cfec387832bf86a1949edddd021ebd72a3bad6f90c5c7f5d19b",
+      "size": 88257
     },
     {
-      "url": "TianqingCarLauncher_v4.1.part2.b64",
-      "sha256": "663988288dae66fbcd7cbf540934b7232596fbd063c6ecb455c83607d0ffb411",
-      "size": 87233
+      "url": "TianqingCarLauncher_v4.2.part2.b64",
+      "sha256": "e22f15e8e8c2807c7d17c85fd7cc793a5f98041fb81d08bfa6c870785e7ea8a8",
+      "size": 88257
     },
     {
-      "url": "TianqingCarLauncher_v4.1.part3.b64",
-      "sha256": "7d4744a920fe94b6fe161701a9223d56e08cc767cded847a9587cf660244f2d0",
-      "size": 87232
+      "url": "TianqingCarLauncher_v4.2.part3.b64",
+      "sha256": "e276bdcef94a3bc9368f5b1aa9fad81ecd514641e8ba5cab921a7898011e3d18",
+      "size": 88256
     },
     {
-      "url": "TianqingCarLauncher_v4.1.part4.b64",
-      "sha256": "8f7a525ac941e06a336685b373c8e9ad072ee0d1166aa77e9367a03f24b57959",
-      "size": 87232
+      "url": "TianqingCarLauncher_v4.2.part4.b64",
+      "sha256": "ff5eda9113eb8c74cbb1ed3dd1a2c2f86604c8681c508f7073f664b7ad527496",
+      "size": 88256
     }
   ],
-  "notes": "v4.1：藍牙燈修復，關閉顯示藍牙關熄燈、開啟未連顯示藍牙未連熄燈、連上才亮已連；手機藍牙全關不再誤顯示開；原廠藍牙與系統不一致以系統藍牙頁為準，CarPlay 連線中藍牙顯示未連不代表斷線。保留 v4.0 CarPlay 大按鈕、導航先選路段、藍牙音樂原廠頁、WiFi燈、手機電量刪除、分段驗證更新、CAN NA、導航王提醒、安裝首次啟用需密碼（私下交付不公開）。停好車再安裝測試。"
+  "notes": "v4.2：晝夜亮度修復（短按晝/夜介面明暗真的變並顯示目前模式、長按自動依時間、記住選擇；有系統亮度授權才同步系統亮度，沒授權提示原廠亮度由車機/大燈控制）＋YouTube 網路條件，網路沒開 YouTube 不能按。沒有效網際網路時（WiFi 連上但沒通外網也算）主畫面中間、底排、狀態列 YouTube 全部變灰顯示沒網路，點下去只跳「網路沒開，先連 WiFi／手機熱點再開 YouTube」、不啟動 YouTube，避免沒網路點了當機/卡住；連上網路自動變回可按，不用重開。語音、引導測試、常用格/全部程式點 YouTube 同樣擋下。其他按鈕不動。保留 v4.1 藍牙三態、CarPlay 大按鈕、導航先選路段、藍牙音樂原廠頁、WiFi燈、手機電量刪除、分段驗證更新、CAN NA、導航王提醒、安裝首次啟用需密碼（私下交付不公開）。停好車再安裝測試。"
 }
