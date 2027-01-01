@@ -1,8 +1,30 @@
 {
-  "versionCode": 35,
-  "versionName": "3.5",
-  "downloadUrl": "TianqingCarLauncher_v3.5.apk.b64",
-  "sha256": "a8f8462c55b3e33d0b8f519433a35672a3734219d7257a7c23f9b1cb60459d40",
-  "apkSize": 1381122,
-  "notes": "v3.5：手機電量真實百分比數量（藍牙系統/BLE電量服務回報才顯示，讀不到NA不滿格）；CAN自動偵測（有真值才已安裝，讀不到NA不一直問）；修下載SHA（b64單行＋容錯解碼）；導航王自動更新檢查（連網路每7天提醒，同意才開圖資/App更新）；藍牙音樂開原廠BT Music來源；安裝首次啟用需密碼（密碼私下交付，不公開）；神盾與Google一起開。停好車再安裝測試。"
+  "versionCode": 36,
+  "versionName": "3.6",
+  "downloadUrl": "TianqingCarLauncher_v3.6.apk.b64",
+  "sha256": "8779599810192e982280c54c76f9019e886cf03eea3c12fb47e51c9b478afe5d",
+  "apkSize": 340738,
+  "parts": [
+    {
+      "url": "TianqingCarLauncher_v3.6.part1.b64",
+      "sha256": "e454c364a238669e7f40b8935aab1ec997c14d1755c86dff9f0af701bb8b58f3",
+      "size": 85185
+    },
+    {
+      "url": "TianqingCarLauncher_v3.6.part2.b64",
+      "sha256": "32a8f09f2e34bcf46a5dc9a1b1778c69e091ec813c801c2d9751cb4a12cee82e",
+      "size": 85185
+    },
+    {
+      "url": "TianqingCarLauncher_v3.6.part3.b64",
+      "sha256": "700d4ff209a01f1a8d5d1cce158b6c7df14cf1dfa064e518151938a0940f2647",
+      "size": 85185
+    },
+    {
+      "url": "TianqingCarLauncher_v3.6.part4.b64",
+      "sha256": "4bf67ea4e139422f14082f3127dd8e8026247460617cf1a664381820796ab94d",
+      "size": 85183
+    }
+  ],
+  "notes": "v3.6：修舊版下載SHA不對（檔案瘦身背景壓小、舊版串流解碼較不易截斷；新版分段驗證下載、每段驗SHA失敗只重下該段）；手機電量真實百分比（讀不到NA）；CAN自動偵測（讀不到NA不一直問）；導航王自動更新檢查；藍牙音樂開原廠來源；安裝首次啟用需密碼（私下交付不公開）；神盾與Google一起開。停好車再安裝測試。"
 }
