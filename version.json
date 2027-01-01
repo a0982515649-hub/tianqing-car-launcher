@@ -1,30 +1,30 @@
 {
-  "versionCode": 54,
-  "versionName": "5.4",
-  "downloadUrl": "TianqingCarLauncher_v5.4.apk.b64",
-  "sha256": "8b1df2dbf9e87152aff6b9ae61a0b833dcf507ff25d14fb30e959b25b5ccf5ac",
+  "versionCode": 55,
+  "versionName": "5.5",
+  "downloadUrl": "TianqingCarLauncher_v5.5.apk.b64",
+  "sha256": "97e2f67f8739123813de6d3387cf6e175ba6a7f57395106700f8866d4ef32da8",
   "apkSize": 451408,
   "parts": [
     {
-      "url": "TianqingCarLauncher_v5.4.part1.b64",
-      "sha256": "84886ec89d033b26eb78bb4bd92e46596cd7b825be0d13853057ce295cf1c60b",
+      "url": "TianqingCarLauncher_v5.5.part1.b64",
+      "sha256": "5062d3de40e49e588cb442246df274da287ec9d05814bcb76e962ba9397bef22",
       "size": 112852
     },
     {
-      "url": "TianqingCarLauncher_v5.4.part2.b64",
+      "url": "TianqingCarLauncher_v5.5.part2.b64",
       "sha256": "dd016bb5bd1ac6fe6e3f177401244ffe3966b22d3d09710e11889fa61b6d4c5a",
       "size": 112852
     },
     {
-      "url": "TianqingCarLauncher_v5.4.part3.b64",
-      "sha256": "54411b7e0dc38d7a1112f2607fa5b0e2b881cc5dd3f2e9d0cc54b0c21f789783",
+      "url": "TianqingCarLauncher_v5.5.part3.b64",
+      "sha256": "0381f6dfbe66da0f2f610f7fb9b550b26606a90085b6b471f6420cf477955dd7",
       "size": 112852
     },
     {
-      "url": "TianqingCarLauncher_v5.4.part4.b64",
-      "sha256": "20cbccf4ceeab68758e6d40619f841045329ce91af34c5827a8bd9bd1a58e4f7",
+      "url": "TianqingCarLauncher_v5.5.part4.b64",
+      "sha256": "a1f832803bdc7cdd3ae19fb2b268c416c0b9fb8cfc07deba169056548fac5443",
       "size": 112852
     }
   ],
-  "notes": "v5.4：夜間亮度切換不再整頁重建。實機舊版按夜間亮度後卡死崩潰，根因亮度切換與自動跨18:00/06:00都整頁重建、主執行緒忙碌時變卡死；本版改原地更新視窗亮度/遮罩/背景/面板與按鈕配色，連按合併去抖，卡片透明度與常用格也原地更新。保留v5.3防卡修正，功能與藍牙/WiFi判定不變。測速資料內建（警政署7320，2026-12-31，1942筆）＋平台更新、CAN NA、安裝首次啟用需密碼（私下不公開）。停好車再安裝測試。"
+  "notes": "v5.5：介面文字不卡版。實機 v5.4 照片中欄藍牙音樂/CarPlay 副標被切一半、左下按鈕文字被切、底排兩行字貼邊、YouTube 沒網路三行被切、最右原廠按鈕被邊緣切；本版按鈕縮內距關字體留白、兩行按鈕列高加大字級下修副標縮短、底排加大改兩行、右側多留邊。功能與藍牙/WiFi 判定不變，保留 v5.3 防卡與 v5.4 亮度原地更新。測速資料內建（警政署7320，2026-12-31，1942筆）＋平台更新、CAN NA、安裝首次啟用需密碼（私下不公開）。停好車再安裝測試。"
 }
