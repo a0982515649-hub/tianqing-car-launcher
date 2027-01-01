@@ -1,30 +1,30 @@
 {
-  "versionCode": 53,
-  "versionName": "5.3",
-  "downloadUrl": "TianqingCarLauncher_v5.3.apk.b64",
-  "sha256": "d559e150070bb6153d8e944ed056d338052b8d3467d346caa614ac72f445efb4",
+  "versionCode": 54,
+  "versionName": "5.4",
+  "downloadUrl": "TianqingCarLauncher_v5.4.apk.b64",
+  "sha256": "8b1df2dbf9e87152aff6b9ae61a0b833dcf507ff25d14fb30e959b25b5ccf5ac",
   "apkSize": 451408,
   "parts": [
     {
-      "url": "TianqingCarLauncher_v5.3.part1.b64",
-      "sha256": "ef4ca2e32280b173e3cd15989d664c3fed51a9d8e749a77e72a59b9742abdadb",
+      "url": "TianqingCarLauncher_v5.4.part1.b64",
+      "sha256": "84886ec89d033b26eb78bb4bd92e46596cd7b825be0d13853057ce295cf1c60b",
       "size": 112852
     },
     {
-      "url": "TianqingCarLauncher_v5.3.part2.b64",
-      "sha256": "a4445af26a89fc1840f726888b68f0f0e89fd80efb796a1d4bc69cf6a112d660",
+      "url": "TianqingCarLauncher_v5.4.part2.b64",
+      "sha256": "dd016bb5bd1ac6fe6e3f177401244ffe3966b22d3d09710e11889fa61b6d4c5a",
       "size": 112852
     },
     {
-      "url": "TianqingCarLauncher_v5.3.part3.b64",
-      "sha256": "f9fa635506e27816f83171ff5a558baabd578059957c2bf6733d8c872e284b4e",
+      "url": "TianqingCarLauncher_v5.4.part3.b64",
+      "sha256": "54411b7e0dc38d7a1112f2607fa5b0e2b881cc5dd3f2e9d0cc54b0c21f789783",
       "size": 112852
     },
     {
-      "url": "TianqingCarLauncher_v5.3.part4.b64",
-      "sha256": "5c7eb274c61b0e13491b34ad884776a3537e6669e0506162595533d952e2503f",
+      "url": "TianqingCarLauncher_v5.4.part4.b64",
+      "sha256": "20cbccf4ceeab68758e6d40619f841045329ce91af34c5827a8bd9bd1a58e4f7",
       "size": 112852
     }
   ],
-  "notes": "v5.3：防整介面卡住最小修正，功能與判定不變。狀態判定改每2秒（事件即時不變）、CAN掃描移背景主畫面只讀快取、預熱延後5秒低優先分段、自動檢查延後8秒、網路回呼三路重複觸發合併去抖、背景WiFi掃描60秒節流、全部程式載入窗加取消與8秒逾時。藍牙code9/code34判定、WiFi v5.1判定與自動連節流、藍牙音樂音源、CarPlay、測速、密碼、更新機制不變。保留測速資料內建（警政署7320，2026-12-31，1942筆）＋平台更新、CAN NA、安裝首次啟用需密碼（私下不公開）。停好車再安裝測試。"
+  "notes": "v5.4：夜間亮度切換不再整頁重建。實機舊版按夜間亮度後卡死崩潰，根因亮度切換與自動跨18:00/06:00都整頁重建、主執行緒忙碌時變卡死；本版改原地更新視窗亮度/遮罩/背景/面板與按鈕配色，連按合併去抖，卡片透明度與常用格也原地更新。保留v5.3防卡修正，功能與藍牙/WiFi判定不變。測速資料內建（警政署7320，2026-12-31，1942筆）＋平台更新、CAN NA、安裝首次啟用需密碼（私下不公開）。停好車再安裝測試。"
 }
