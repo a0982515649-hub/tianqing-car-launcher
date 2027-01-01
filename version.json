@@ -1,30 +1,30 @@
 {
-  "versionCode": 40,
-  "versionName": "4.0",
-  "downloadUrl": "TianqingCarLauncher_v4.0.apk.b64",
-  "sha256": "23d34f4bb55867f5dae8854a1d87d13c9e9828043a25617cc759dd6eaa61a97e",
+  "versionCode": 41,
+  "versionName": "4.1",
+  "downloadUrl": "TianqingCarLauncher_v4.1.apk.b64",
+  "sha256": "1651343426206f59d1b223adc8c45dcd6d9f19178d9269421eab5225b36a8f09",
   "apkSize": 348930,
   "parts": [
     {
-      "url": "TianqingCarLauncher_v4.0.part1.b64",
-      "sha256": "79c2bac211ef1df125e2b97f6a3a8117a3ae864ac2f92a7cad157e8ead3dbd0e",
+      "url": "TianqingCarLauncher_v4.1.part1.b64",
+      "sha256": "b817e68ed8222e5fd28423a0e677c1068119ab4fe1c39e32c3004aa3bac239bf",
+      "size": 87233
+    },
+    {
+      "url": "TianqingCarLauncher_v4.1.part2.b64",
+      "sha256": "663988288dae66fbcd7cbf540934b7232596fbd063c6ecb455c83607d0ffb411",
+      "size": 87233
+    },
+    {
+      "url": "TianqingCarLauncher_v4.1.part3.b64",
+      "sha256": "7d4744a920fe94b6fe161701a9223d56e08cc767cded847a9587cf660244f2d0",
       "size": 87232
     },
     {
-      "url": "TianqingCarLauncher_v4.0.part2.b64",
-      "sha256": "265845bb708cb4c7d2406f00ad96dc7636a100f853e86d4daef2e0cf0590a098",
-      "size": 87233
-    },
-    {
-      "url": "TianqingCarLauncher_v4.0.part3.b64",
-      "sha256": "8ee874068845f09ac9d95936d24400e075bcbcd40a0dcd98667ee56702ce6dd2",
-      "size": 87233
-    },
-    {
-      "url": "TianqingCarLauncher_v4.0.part4.b64",
-      "sha256": "b95ad0ff3780708af7a88a929d989c5b1b0037f851d4a9abe9ee26c99035605e",
+      "url": "TianqingCarLauncher_v4.1.part4.b64",
+      "sha256": "8f7a525ac941e06a336685b373c8e9ad072ee0d1166aa77e9367a03f24b57959",
       "size": 87232
     }
   ],
-  "notes": "v4.0：主畫面大按鈕 CarPlay（iPhone），上車一按開 Car Link 2.0 進 CarPlay，用 iPhone 的 Google Maps/音樂/電話（實機已驗證 Car Link 可進 CarPlay）；偵測優先 Car Link、其次 ZLink/TLink/CarPlay、億連手機互聯備援，長按手選入口記住；進 CarPlay 前先開神盾可選、預設關，浮窗在 CarPlay 上未驗證。保留 v3.9：導航全部先看路段選擇不直接跳導航、藍牙音樂只開原廠藍牙App排除本地音樂、WiFi/藍牙燈同步、藍牙開系統頁、手機電量已刪除、分段驗證更新、CAN自動偵測NA、導航王自動更新、安裝首次啟用需密碼（私下交付不公開）。停好車再安裝測試。"
+  "notes": "v4.1：藍牙燈修復，關閉顯示藍牙關熄燈、開啟未連顯示藍牙未連熄燈、連上才亮已連；手機藍牙全關不再誤顯示開；原廠藍牙與系統不一致以系統藍牙頁為準，CarPlay 連線中藍牙顯示未連不代表斷線。保留 v4.0 CarPlay 大按鈕、導航先選路段、藍牙音樂原廠頁、WiFi燈、手機電量刪除、分段驗證更新、CAN NA、導航王提醒、安裝首次啟用需密碼（私下交付不公開）。停好車再安裝測試。"
 }
