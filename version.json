@@ -1,30 +1,30 @@
 {
-  "versionCode": 51,
-  "versionName": "5.1",
-  "downloadUrl": "TianqingCarLauncher_v5.1.apk.b64",
-  "sha256": "ead3dfa8459c834aabfecb60759ad03d53ee3ba173e79972d62cb039714a7989",
-  "apkSize": 447312,
+  "versionCode": 52,
+  "versionName": "5.2",
+  "downloadUrl": "TianqingCarLauncher_v5.2.apk.b64",
+  "sha256": "7a2fadd02dd511576405fdeb97cd4c35406266eb8840f9c961d53b4072a96e2d",
+  "apkSize": 451408,
   "parts": [
     {
-      "url": "TianqingCarLauncher_v5.1.part1.b64",
-      "sha256": "eacf9da383237b70ebda6101dc298b1ea95ee6376dacad3e7601c5affa83dcba",
-      "size": 111828
+      "url": "TianqingCarLauncher_v5.2.part1.b64",
+      "sha256": "ed1bbb94c483b2a04e24d1b7b966f12d6c90d215fc125a387cb133af406349af",
+      "size": 112852
     },
     {
-      "url": "TianqingCarLauncher_v5.1.part2.b64",
-      "sha256": "c77e501e9ff49266957842eb02e3002a3475c5d0eb5009ed1633511a2d947c37",
-      "size": 111828
+      "url": "TianqingCarLauncher_v5.2.part2.b64",
+      "sha256": "dd016bb5bd1ac6fe6e3f177401244ffe3966b22d3d09710e11889fa61b6d4c5a",
+      "size": 112852
     },
     {
-      "url": "TianqingCarLauncher_v5.1.part3.b64",
-      "sha256": "b1f9fe12088b1a46ff6475549bf5f8548c901a96b90618a9ad62560e5d356fca",
-      "size": 111828
+      "url": "TianqingCarLauncher_v5.2.part3.b64",
+      "sha256": "758efa8504dd2e48c1fd665eec8bbe86de9b8ad279b7a23c2db07614d29ee9d1",
+      "size": 112852
     },
     {
-      "url": "TianqingCarLauncher_v5.1.part4.b64",
-      "sha256": "c9a559cab633543c6b768085b412102b6f8fcc94674e7214433f2f551fcd85dd",
-      "size": 111828
+      "url": "TianqingCarLauncher_v5.2.part4.b64",
+      "sha256": "88c4f21d9f083d679b795971644ebb3c4797269c517ecb2c10d9b79e86d6178f",
+      "size": 112852
     }
   ],
-  "notes": "v5.1：修 WiFi 已連線卻判未連＋跳找不到已配對對話框（藍牙判定與藍牙音樂音源不動）。實機診斷證據：系統已連線、supplicant 完成＋IP＋系統同 IP 證實三條件全成立、未上鎖，唯一卡住 DetailedState 停在 OBTAINING_IPADDR 不進 CONNECTED，v5.0 把它當必要條件造成假未連，自動連誤判逾時失敗退避。v5.1 DetailedState/BSSID/networkId 只作診斷參考不一票否決；supplicant COMPLETED＋WifiInfo IP＋系統 WiFi IPv4 當下同時成立即已連亮燈寫 WiFi 已連加名稱並解除上鎖（上鎖後 3 秒保護擋斷開瞬間殘留假亮）。已連時自動連完全停手、不計失敗不退避、連續失敗清零，找不到已配對對話框只在使用者主動短按且真未連逾時才跳。斷開熄燈、連接中（無 IP 或 supplicant 未完成）不亮、自動連節流退避維持。保留測速資料內建（警政署7320，2026-12-31，1942筆）＋平台更新、CarPlay、分段驗證更新、CAN NA、安裝首次啟用需密碼（私下不公開）。停好車再安裝測試。"
+  "notes": "v5.2：介面點擊速度優化，功能與判定不變。按鈕按下立刻變亮加黃框回饋（舊版每秒重畫還把按下態清掉）；狀態不變不重畫（每秒約99次UI操作降為15次輕比對）；狀態更新150毫秒合併；藍牙判定700毫秒短快取、事件即清；CarPlay/藍牙音樂/導航王/神盾/App名稱掃描快取5分鐘並於啟動後背景預熱，點擊不再全掃；全部程式與藍牙/WiFi診斷先開載入窗、背景收集；測速1,942筆載入與背景圖解碼移出主執行緒。藍牙code9/code34判定、WiFi v5.1判定與自動連節流、藍牙音樂音源、CarPlay、測速、密碼、更新機制不變。保留測速資料內建（警政署7320，2026-12-31，1942筆）＋平台更新、CAN NA、安裝首次啟用需密碼（私下不公開）。停好車再安裝測試。"
 }
