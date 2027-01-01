@@ -1,30 +1,30 @@
 {
-  "versionCode": 47,
-  "versionName": "4.7",
-  "downloadUrl": "TianqingCarLauncher_v4.7.apk.b64",
-  "sha256": "fd42b92b56353ce9ee6018a27d90548628304b887bc3d5cf0c4a0482a21d41ae",
+  "versionCode": 48,
+  "versionName": "4.8",
+  "downloadUrl": "TianqingCarLauncher_v4.8.apk.b64",
+  "sha256": "9846cd23383fb6e9afb9ce4cf8c149d92855c8b51301ca209c8c091f8673b9e8",
   "apkSize": 439120,
   "parts": [
     {
-      "url": "TianqingCarLauncher_v4.7.part1.b64",
-      "sha256": "2a78924fc8678d878416ce92c24c7aae2b20cac188db316a14e87d7fc479cad2",
+      "url": "TianqingCarLauncher_v4.8.part1.b64",
+      "sha256": "7eefa225a115ffbd9961cc7bdc454044f190da0b18874c0d6160498894b76b0d",
       "size": 109780
     },
     {
-      "url": "TianqingCarLauncher_v4.7.part2.b64",
+      "url": "TianqingCarLauncher_v4.8.part2.b64",
       "sha256": "76255502fad843a7549a0b4937af0a38eef75966bacaff942e19cc87bfe66889",
       "size": 109780
     },
     {
-      "url": "TianqingCarLauncher_v4.7.part3.b64",
-      "sha256": "446d43b61701abe350553c004c910d618ded2cc10f06e911c21c1ee59156834a",
+      "url": "TianqingCarLauncher_v4.8.part3.b64",
+      "sha256": "45964d955fc5d29defa96acc5989b2894555c27d78ded2be52a132d3a00e2acd",
       "size": 109780
     },
     {
-      "url": "TianqingCarLauncher_v4.7.part4.b64",
-      "sha256": "de1822831dbd0d224edf25ff8657f68005a96fb006dfac636a0a04dbf677a358",
+      "url": "TianqingCarLauncher_v4.8.part4.b64",
+      "sha256": "075efadc91e978a6262ba345c99b768f96c8c97631dafb4eeb9b86118af015ad",
       "size": 109780
     }
   ],
-  "notes": "v4.7：藍牙＋WiFi 一版修。實機診斷標準路全滅確認原廠藍牙模組分離，藍牙改原廠唯讀訊號（FYT IPC 訂閱/QF 屬性/TWUtil/Settings 鍵/音訊裝置）任一證實連上亮燈寫藍牙連接成功；找到以前連過的藍牙裝置與 WiFi 網路雙邊開自動觸發連線，失敗寫清原因下一步；WiFi 判定放寬 SSID 讀不到不擋、IP＋系統證實才寫已連；診斷頁藍牙＋WiFi 同頁一起判斷、與主畫面同一套邏輯。保留原廠藍牙介面、測速資料內建（警政署7320，2026-12-31，1942筆）＋平台更新、晝夜亮度、YouTube網路條件、CarPlay、分段驗證更新、CAN NA、安裝首次啟用需密碼（私下不公開）。停好車再安裝測試。"
+  "notes": "v4.8：修藍牙斷開假亮＋WiFi 連接中假亮。藍牙只認 FYT 連線狀態碼 code9 U_PHONE_STATE（2已連/3撥號/4響鈴/5通話）與 code34 U_A2DP_SINK_STATE=2，code7 裝置名只作顯示永遠不作連上證據，每3秒重訂閱狀態碼清舊值，斷開熄燈寫已配對未連接，寧可不亮不可假亮。WiFi 要 supplicant 完成＋拿到IP＋系統證實三條件全成立才亮燈寫已連，找到設備/連接中/取得IP中寫連接中不亮，斷開熄燈。診斷頁加連線狀態碼原始值/最後變化時間/判定依據。保留原廠藍牙介面、測速資料內建（警政署7320，2026-12-31，1942筆）＋平台更新、晝夜亮度、YouTube網路條件、CarPlay、分段驗證更新、CAN NA、安裝首次啟用需密碼（私下不公開）。停好車再安裝測試。"
 }
