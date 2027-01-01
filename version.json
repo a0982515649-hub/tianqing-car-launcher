@@ -1,30 +1,30 @@
 {
-  "versionCode": 49,
-  "versionName": "4.9",
-  "downloadUrl": "TianqingCarLauncher_v4.9.apk.b64",
-  "sha256": "74e2f3f700cf94f7e6768d63eb900af317c6dc400a7f699714ab3e319bff0e21",
-  "apkSize": 443216,
+  "versionCode": 50,
+  "versionName": "5.0",
+  "downloadUrl": "TianqingCarLauncher_v5.0.apk.b64",
+  "sha256": "d3dc84feb94b8f831d86e7a7d5b5bb2fa3a125f231243fce74df88f5eed56a79",
+  "apkSize": 447312,
   "parts": [
     {
-      "url": "TianqingCarLauncher_v4.9.part1.b64",
-      "sha256": "a2018d11189c88b29760018ab28b9f1b013c5a984eabc8876d08ac311bba098a",
-      "size": 110804
+      "url": "TianqingCarLauncher_v5.0.part1.b64",
+      "sha256": "f865eb4ecdf8fc2ca69ea41951700b9ced38e446bcd63d3b929fd23a170cc601",
+      "size": 111828
     },
     {
-      "url": "TianqingCarLauncher_v4.9.part2.b64",
-      "sha256": "4faf3be22672cee5abcbc2cacce9b336a71d47db28f179c980d79f7e97e49299",
-      "size": 110804
+      "url": "TianqingCarLauncher_v5.0.part2.b64",
+      "sha256": "c77e501e9ff49266957842eb02e3002a3475c5d0eb5009ed1633511a2d947c37",
+      "size": 111828
     },
     {
-      "url": "TianqingCarLauncher_v4.9.part3.b64",
-      "sha256": "1ced31763a865e618ae8182bb968e09a21ef2401a1f28a484e59624583d08fad",
-      "size": 110804
+      "url": "TianqingCarLauncher_v5.0.part3.b64",
+      "sha256": "ae1a7666b20683f3a63b8dfdd258c4383361490a8ad17d8b65529c2b628cbe52",
+      "size": 111828
     },
     {
-      "url": "TianqingCarLauncher_v4.9.part4.b64",
-      "sha256": "2d118a765f047cab7153e4d926674b2c01e75798a6b18f3e6d1501383c82891e",
-      "size": 110804
+      "url": "TianqingCarLauncher_v5.0.part4.b64",
+      "sha256": "327182f22a75e549783c592bafbbb497019d8fee92f9bcd056daf57d51b2e6ab",
+      "size": 111828
     }
   ],
-  "notes": "v4.9：修 WiFi 斷開假亮＋藍牙音樂回主畫面沒聲音（藍牙連接判定已好不動）。WiFi 面板顯示已儲存未連線時主畫面熄燈：斷開事件立刻上鎖，新連上事件前一律不亮，舊 IP 殘留不算；真連上才亮。藍牙音樂：點藍牙音樂先切原廠藍牙音源，進原廠頁播放後回主畫面自動保持藍牙音源，音樂持續不中斷。診斷頁加 WiFi 事件/上鎖時間與藍牙音源狀態。保留測速資料內建（警政署7320，2026-12-31，1942筆）＋平台更新、CarPlay、分段驗證更新、CAN NA、安裝首次啟用需密碼（私下不公開）。停好車再安裝測試。"
+  "notes": "v5.0：修 WiFi 連線不穩定＋全畫面狀態不一致＋驗證失敗誤判密碼（藍牙判定與藍牙音樂音源不動）。連線穩定優先：已連上/連接中/判定不確定/換鑰中絕不觸發重連踢連線，全面不用 reassociate，失敗退避 60 秒起加倍上限 5 分鐘、掃描節流；換鑰短暫變化不反覆熄燈，真斷開仍立刻熄燈不假亮。全畫面 WiFi 單一判定：頂部格、右側狀態條、天氣提示同一狀態，連接中右側寫連接中黃色、未連寫未連接，不再一邊連接中一邊已連接。驗證失敗連續 3 次不同嘗試跨 60 秒才提示密碼可能變更，一般失敗只寫連接失敗稍後自動重試，不跳忘記網路對話框，密碼沒改不要忘記網路。保留測速資料內建（警政署7320，2026-12-31，1942筆）＋平台更新、CarPlay、分段驗證更新、CAN NA、安裝首次啟用需密碼（私下不公開）。停好車再安裝測試。"
 }
