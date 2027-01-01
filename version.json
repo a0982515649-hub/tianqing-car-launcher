@@ -2,7 +2,7 @@
   "versionCode": 49,
   "versionName": "4.9",
   "downloadUrl": "TianqingCarLauncher_v4.9.apk.b64",
-  "sha256": "d3c7bb6741b32c90aa3f52c983f3936c96d0fcb8a24b94d28f576abc31144cb7",
+  "sha256": "74e2f3f700cf94f7e6768d63eb900af317c6dc400a7f699714ab3e319bff0e21",
   "apkSize": 443216,
   "parts": [
     {
@@ -17,14 +17,14 @@
     },
     {
       "url": "TianqingCarLauncher_v4.9.part3.b64",
-      "sha256": "af750193901353bd5478b3caa8609c444ec67a08782578028fbcf6834b6f8918",
+      "sha256": "1ced31763a865e618ae8182bb968e09a21ef2401a1f28a484e59624583d08fad",
       "size": 110804
     },
     {
       "url": "TianqingCarLauncher_v4.9.part4.b64",
-      "sha256": "b08f29ab5d2235f64487470b02cc1024d875cf5049c0a365eba88c49fdc7e0ab",
+      "sha256": "2d118a765f047cab7153e4d926674b2c01e75798a6b18f3e6d1501383c82891e",
       "size": 110804
     }
   ],
-  "notes": "v4.9：修 WiFi 斷開假亮（藍牙已好不動）。WiFi 面板顯示已儲存未連線時主畫面必須熄燈：斷開事件（onLost/onUnavailable/NetworkInfo DISCONNECTED/supplicant 未完成/WiFi 關閉）立刻上鎖熄燈，新連上事件前一律不亮，舊 IP/舊狀態殘留不算；IP 只認 WifiInfo 自己的 IP，系統證實須同一個 IPv4，另加 BSSID/networkId/DetailedState 一致。診斷頁加 WiFi 最後事件、上鎖/解鎖時間與三條件成立時間。保留原廠藍牙介面與連接成功才亮燈、測速資料內建（警政署7320，2026-12-31，1942筆）＋平台更新、晝夜亮度、YouTube網路條件、CarPlay、分段驗證更新、CAN NA、安裝首次啟用需密碼（私下不公開）。停好車再安裝測試。"
+  "notes": "v4.9：修 WiFi 斷開假亮＋藍牙音樂回主畫面沒聲音（藍牙連接判定已好不動）。WiFi 面板顯示已儲存未連線時主畫面熄燈：斷開事件立刻上鎖，新連上事件前一律不亮，舊 IP 殘留不算；真連上才亮。藍牙音樂：點藍牙音樂先切原廠藍牙音源，進原廠頁播放後回主畫面自動保持藍牙音源，音樂持續不中斷。診斷頁加 WiFi 事件/上鎖時間與藍牙音源狀態。保留測速資料內建（警政署7320，2026-12-31，1942筆）＋平台更新、CarPlay、分段驗證更新、CAN NA、安裝首次啟用需密碼（私下不公開）。停好車再安裝測試。"
 }
