@@ -1,30 +1,30 @@
 {
-  "versionCode": 42,
-  "versionName": "4.2",
-  "downloadUrl": "TianqingCarLauncher_v4.2.apk.b64",
-  "sha256": "438333f5162cbd179ca7e5dd4d5c413951b9b282547bd5f67498e029c5643ba3",
-  "apkSize": 353026,
+  "versionCode": 43,
+  "versionName": "4.3",
+  "downloadUrl": "TianqingCarLauncher_v4.3.apk.b64",
+  "sha256": "65618059fc5d8c205b0289ea42570f46cc9f1528b85cff600c49c9b830edf18f",
+  "apkSize": 357122,
   "parts": [
     {
-      "url": "TianqingCarLauncher_v4.2.part1.b64",
-      "sha256": "5df26d4abcef8cfec387832bf86a1949edddd021ebd72a3bad6f90c5c7f5d19b",
-      "size": 88257
+      "url": "TianqingCarLauncher_v4.3.part1.b64",
+      "sha256": "aeea6a7d47c3ec2a97d7c5be82e417282199e2f0b16e86a0c3a94aad1a72ea01",
+      "size": 89281
     },
     {
-      "url": "TianqingCarLauncher_v4.2.part2.b64",
-      "sha256": "e22f15e8e8c2807c7d17c85fd7cc793a5f98041fb81d08bfa6c870785e7ea8a8",
-      "size": 88257
+      "url": "TianqingCarLauncher_v4.3.part2.b64",
+      "sha256": "c5505789de55a173e31f6be18c308e39091150f94754fc9f26f77dbe510dceac",
+      "size": 89281
     },
     {
-      "url": "TianqingCarLauncher_v4.2.part3.b64",
-      "sha256": "e276bdcef94a3bc9368f5b1aa9fad81ecd514641e8ba5cab921a7898011e3d18",
-      "size": 88256
+      "url": "TianqingCarLauncher_v4.3.part3.b64",
+      "sha256": "f2d6221ddacd55ff7a71ccf63370db7f4211d70acff72ca8ad288c0f4ec02a5b",
+      "size": 89281
     },
     {
-      "url": "TianqingCarLauncher_v4.2.part4.b64",
-      "sha256": "ff5eda9113eb8c74cbb1ed3dd1a2c2f86604c8681c508f7073f664b7ad527496",
-      "size": 88256
+      "url": "TianqingCarLauncher_v4.3.part4.b64",
+      "sha256": "cf54944b4ffbbe9ff9cef6c3db4f8008f0f0a8ef56765ea69bd6d828dab0228e",
+      "size": 89279
     }
   ],
-  "notes": "v4.2：晝夜亮度修復（短按晝/夜介面明暗真的變並顯示目前模式、長按自動依時間、記住選擇；有系統亮度授權才同步系統亮度，沒授權提示原廠亮度由車機/大燈控制）＋YouTube 網路條件，網路沒開 YouTube 不能按。沒有效網際網路時（WiFi 連上但沒通外網也算）主畫面中間、底排、狀態列 YouTube 全部變灰顯示沒網路，點下去只跳「網路沒開，先連 WiFi／手機熱點再開 YouTube」、不啟動 YouTube，避免沒網路點了當機/卡住；連上網路自動變回可按，不用重開。語音、引導測試、常用格/全部程式點 YouTube 同樣擋下。其他按鈕不動。保留 v4.1 藍牙三態、CarPlay 大按鈕、導航先選路段、藍牙音樂原廠頁、WiFi燈、手機電量刪除、分段驗證更新、CAN NA、導航王提醒、安裝首次啟用需密碼（私下交付不公開）。停好車再安裝測試。"
+  "notes": "v4.3：藍牙配對狀態顯示。主畫面藍牙格分清關（熄燈）、未連（熄燈，已配對名稱只作輔助說明不寫成已連）、搜尋中/配對中/連線中、配對成功、已連加裝置名稱（亮燈，讀不到名稱不編）、配對失敗/連線失敗/已中斷跳提示給下一步（開原廠配對頁/重配教學，行車中延後停車才跳）。監聽配對、ACL、adapter 與 profile 連線事件，回主畫面與每秒重讀；原廠 stack 不給標準 API 時以 profile 已連清單推斷，不假裝配對成功。點藍牙仍開原廠/系統配對頁，不自做配對、不自動配對、不存配對碼。保留 v4.2 晝夜亮度修復、YouTube 網路條件（沒網路不能按），v4.1 藍牙三態、CarPlay 大按鈕、導航先選路段、藍牙音樂原廠頁、WiFi燈、手機電量刪除、分段驗證更新、CAN NA、導航王提醒、安裝首次啟用需密碼（私下交付不公開）。停好車再安裝測試。"
 }
