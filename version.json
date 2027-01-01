@@ -1,30 +1,30 @@
 {
-  "versionCode": 52,
-  "versionName": "5.2",
-  "downloadUrl": "TianqingCarLauncher_v5.2.apk.b64",
-  "sha256": "7a2fadd02dd511576405fdeb97cd4c35406266eb8840f9c961d53b4072a96e2d",
+  "versionCode": 53,
+  "versionName": "5.3",
+  "downloadUrl": "TianqingCarLauncher_v5.3.apk.b64",
+  "sha256": "d559e150070bb6153d8e944ed056d338052b8d3467d346caa614ac72f445efb4",
   "apkSize": 451408,
   "parts": [
     {
-      "url": "TianqingCarLauncher_v5.2.part1.b64",
-      "sha256": "ed1bbb94c483b2a04e24d1b7b966f12d6c90d215fc125a387cb133af406349af",
+      "url": "TianqingCarLauncher_v5.3.part1.b64",
+      "sha256": "ef4ca2e32280b173e3cd15989d664c3fed51a9d8e749a77e72a59b9742abdadb",
       "size": 112852
     },
     {
-      "url": "TianqingCarLauncher_v5.2.part2.b64",
-      "sha256": "dd016bb5bd1ac6fe6e3f177401244ffe3966b22d3d09710e11889fa61b6d4c5a",
+      "url": "TianqingCarLauncher_v5.3.part2.b64",
+      "sha256": "a4445af26a89fc1840f726888b68f0f0e89fd80efb796a1d4bc69cf6a112d660",
       "size": 112852
     },
     {
-      "url": "TianqingCarLauncher_v5.2.part3.b64",
-      "sha256": "758efa8504dd2e48c1fd665eec8bbe86de9b8ad279b7a23c2db07614d29ee9d1",
+      "url": "TianqingCarLauncher_v5.3.part3.b64",
+      "sha256": "f9fa635506e27816f83171ff5a558baabd578059957c2bf6733d8c872e284b4e",
       "size": 112852
     },
     {
-      "url": "TianqingCarLauncher_v5.2.part4.b64",
-      "sha256": "88c4f21d9f083d679b795971644ebb3c4797269c517ecb2c10d9b79e86d6178f",
+      "url": "TianqingCarLauncher_v5.3.part4.b64",
+      "sha256": "5c7eb274c61b0e13491b34ad884776a3537e6669e0506162595533d952e2503f",
       "size": 112852
     }
   ],
-  "notes": "v5.2：介面點擊速度優化，功能與判定不變。按鈕按下立刻變亮加黃框回饋（舊版每秒重畫還把按下態清掉）；狀態不變不重畫（每秒約99次UI操作降為15次輕比對）；狀態更新150毫秒合併；藍牙判定700毫秒短快取、事件即清；CarPlay/藍牙音樂/導航王/神盾/App名稱掃描快取5分鐘並於啟動後背景預熱，點擊不再全掃；全部程式與藍牙/WiFi診斷先開載入窗、背景收集；測速1,942筆載入與背景圖解碼移出主執行緒。藍牙code9/code34判定、WiFi v5.1判定與自動連節流、藍牙音樂音源、CarPlay、測速、密碼、更新機制不變。保留測速資料內建（警政署7320，2026-12-31，1942筆）＋平台更新、CAN NA、安裝首次啟用需密碼（私下不公開）。停好車再安裝測試。"
+  "notes": "v5.3：防整介面卡住最小修正，功能與判定不變。狀態判定改每2秒（事件即時不變）、CAN掃描移背景主畫面只讀快取、預熱延後5秒低優先分段、自動檢查延後8秒、網路回呼三路重複觸發合併去抖、背景WiFi掃描60秒節流、全部程式載入窗加取消與8秒逾時。藍牙code9/code34判定、WiFi v5.1判定與自動連節流、藍牙音樂音源、CarPlay、測速、密碼、更新機制不變。保留測速資料內建（警政署7320，2026-12-31，1942筆）＋平台更新、CAN NA、安裝首次啟用需密碼（私下不公開）。停好車再安裝測試。"
 }
