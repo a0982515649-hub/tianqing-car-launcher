@@ -1,30 +1,30 @@
 {
-  "versionCode": 55,
-  "versionName": "5.5",
-  "downloadUrl": "TianqingCarLauncher_v5.5.apk.b64",
-  "sha256": "97e2f67f8739123813de6d3387cf6e175ba6a7f57395106700f8866d4ef32da8",
+  "versionCode": 56,
+  "versionName": "5.6",
+  "downloadUrl": "XiaomiCarLauncher_v5.6.apk.b64",
+  "sha256": "7502124e63b6917737196f066106e4781c2e37cda3772282f4b4c47ecb91a5ce",
   "apkSize": 451408,
   "parts": [
     {
-      "url": "TianqingCarLauncher_v5.5.part1.b64",
-      "sha256": "5062d3de40e49e588cb442246df274da287ec9d05814bcb76e962ba9397bef22",
+      "url": "XiaomiCarLauncher_v5.6.part1.b64",
+      "sha256": "5feb9fbe34ceba090c54cb575d25549d11781446c7396053ff40a1fd614aa313",
       "size": 112852
     },
     {
-      "url": "TianqingCarLauncher_v5.5.part2.b64",
+      "url": "XiaomiCarLauncher_v5.6.part2.b64",
       "sha256": "dd016bb5bd1ac6fe6e3f177401244ffe3966b22d3d09710e11889fa61b6d4c5a",
       "size": 112852
     },
     {
-      "url": "TianqingCarLauncher_v5.5.part3.b64",
-      "sha256": "0381f6dfbe66da0f2f610f7fb9b550b26606a90085b6b471f6420cf477955dd7",
+      "url": "XiaomiCarLauncher_v5.6.part3.b64",
+      "sha256": "edd23b1c824bec01046e1cbf95fef74e00408991f99c08f962a0b87177464c31",
       "size": 112852
     },
     {
-      "url": "TianqingCarLauncher_v5.5.part4.b64",
-      "sha256": "a1f832803bdc7cdd3ae19fb2b268c416c0b9fb8cfc07deba169056548fac5443",
+      "url": "XiaomiCarLauncher_v5.6.part4.b64",
+      "sha256": "b09f4b60b18e549c26e851681c217d37ee2998300f90737829d9ec27c4d84504",
       "size": 112852
     }
   ],
-  "notes": "v5.5：介面文字不卡版。實機 v5.4 照片中欄藍牙音樂/CarPlay 副標被切一半、左下按鈕文字被切、底排兩行字貼邊、YouTube 沒網路三行被切、最右原廠按鈕被邊緣切；本版按鈕縮內距關字體留白、兩行按鈕列高加大字級下修副標縮短、底排加大改兩行、右側多留邊。功能與藍牙/WiFi 判定不變，保留 v5.3 防卡與 v5.4 亮度原地更新。測速資料內建（警政署7320，2026-12-31，1942筆）＋平台更新、CAN NA、安裝首次啟用需密碼（私下不公開）。停好車再安裝測試。"
+  "notes": "v5.6：改名版。介面顯示名稱、主畫面標題、密碼啟用頁、設定說明、通知與語音提示文字、手冊與檔名顯示，名字全部改為小咪；氣象用詞保留。其餘功能與藍牙/WiFi判定不變，保留v5.5文字不卡、v5.4亮度原地更新、v5.3防卡。測速資料內建（警政署7320，2026-12-31，1942筆）＋平台更新、CAN NA、安裝首次啟用需密碼（私下不公開）。停好車再安裝測試。"
 }
